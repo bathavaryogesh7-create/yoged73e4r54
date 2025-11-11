@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amazon Clone — Cart</title>
+  <link rel="stylesheet" href="cart.css">
+  <link rel="stylesheet" href="navbar.css">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+  <!--  Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <div class="logo">
+        <img src="amazon logo.png" alt="Amazon Logo" />
+      </div>
+    </div>
+
+    <div class="nav-center">
+      <select>
+        <option>All</option>
+        <option>Electronics</option>
+        <option>Books</option>
+        <option>Fashion</option>
+      </select>
+      <input type="text" placeholder="Amazon is here....by yogesh" class="search-input" />
+      <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
+
+    <div class="nav-right">
+      <a href="signin.html" target="_self">
+        <p class="small">Hello, Sign in</p>
+      </a>
+      <a href="order-confirmation.html" target="_blank">
+        <div class="nav-option">
+          <p class="bold">Orders</p>
+        </div>
+      </a>
+      <a href="cart.html" target="_blank">
+        <div class="nav-cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span>Cart</span>
+        </div>
+      </a>
+    </div>
+  </nav>
+
+  <!--  Cart  -->
+  <main class="cart-section">
+    <div class="cart-container">
+      <div class="cart-items">
+        <h1>Shopping Cart</h1>
+
+        <div class="cart-item">
+          <img src="gaming.avif" alt="Product 1">
+          <div class="item-details">
+            <h3>NoiseFit Halo Smartwatch</h3>
+            <p class="price">₹4,999</p>
+            <p class="stock">In stock</p>
+            <div class="quantity">
+              <button>-</button>
+              <input type="number" value="1" min="1">
+              <button>+</button>
+            </div>
+            <a href="#" class="remove-btn">Delete</a>
+          </div>
+        </div>
+
+        <div class="cart-item">
+          <img src="pc.jpg" alt="Product 2">
+          <div class="item-details">
+            <h3>boAt Airdopes 141 Wireless Earbuds</h3>
+            <p class="price">₹2,499</p>
+            <p class="stock">In stock</p>
+            <div class="quantity">
+              <button>-</button>
+              <input type="number" value="2" min="1">
+              <button>+</button>
+            </div>
+            <a href="#" class="remove-btn">Delete</a>
+          </div>
+        </div>
+      </div>
+
+      <!--Cart  -->
+      <aside class="cart-summary">
+        <div class="summary-card">
+          <h2>Subtotal (3 items): <span>₹9,997</span></h2>
+          <a href="payment.html" target="_parent">
+          <button class="checkout-btn">Proceed to Buy</button>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!--  Footer Section -->
+  <footer>
+    <a href="#" class="back-option">Back to top</a>
+
+    <div class="footer-links">
+      <ul>
+        <p>Get to Know Us</p>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="#">About Amazon</a>
+        <a href="#">Investor Relations</a>
+        <a href="#">Amazon Devices</a>
+        <a href="#">Amazon Science</a>
+      </ul>
+
+      <ul>
+        <p>Make Money with Us</p>
+        <a href="#">Sell products on Amazon</a>
+        <a href="#">Sell on Amazon Business</a>
+        <a href="#">Sell apps on Amazon</a>
+        <a href="#">Become an Affiliate</a>
+        <a href="#">Self-Publish with Us</a>
+        <a href="#">Host an Amazon Hub</a>
+      </ul>
+
+      <ul>
+        <p>Amazon Payment Products</p>
+        <a href="#">Amazon Business Card</a>
+        <a href="#">Shop with Points</a>
+        <a href="#">Reload Your Balance</a>
+        <a href="#">Amazon Currency Converter</a>
+      </ul>
+
+      <ul>
+        <p>Let Us Help You</p>
+        <a href="#">Amazon and COVID-19</a>
+        <a href="#">Your Account</a>
+        <a href="#">Your Orders</a>
+        <a href="#">Shipping Rates & Policies</a>
+        <a href="#">Returns & Replacements</a>
+        <a href="#">Manage Your Content and Devices</a>
+        <a href="#">Help</a>
+      </ul>
+    </div>
+
+    <div class="country-info">
+      <div class="logo">
+        <img src="amazon logo.png" alt="Amazon Logo" />
+      </div>
+      <div class="options">
+        <select>
+          <option>English</option>
+          <option>Gujarati</option>
+          <option>Hindi</option>
+          <option>Tamil</option>
+        </select>
+        <select>
+          <option>USD - U.S. Dollar</option>
+          <option>INR - Indian Rupee</option>
+        </select>
+        <select>
+          <option>United States</option>
+          <option>India</option>
+          <option>China</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="policies">
+      <div class="pages">
+        <a href="#">Conditions of Use</a>
+        <a href="#">Privacy Notice</a>
+        <a href="#">Your Ads Privacy Choices</a>
+      </div>
+      <p>© 1990–2025, Yogesh.bathavar.com, Inc. or its affiliates</p>
+    </div>
+  </footer>
+</body>
+</html>

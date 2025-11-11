@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amazon Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css" />
+   <link rel="stylesheet" href="navbar.css" />
+    
+</head>
+
+<body>
+    <header>
+        <nav class="navbar" >
+    <div class="nav-left">
+      <div class="logo">
+        <img src="amazon logo.png" height="40px"; ="Amazon Logo" />
+      </div>
+      
+    </div>
+
+    <div class="nav-center">
+      <select >
+        <option>All</option>
+        <option>Electronics</option>
+        <option>Books</option>
+        <option>Fashion</option>
+      </select>
+      <input type="text" placeholder="Amazon is here....by yogesh" class="search-input" />
+      <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
+<a href="signin.html" target="_self">
+    <div class="nav-right"> <!--this is for maintain our sign in right-->
+  <a href="profile.html" target="_self">
+    <p class="small">profile</p>
+  </a>
+  <a href="order-confirmation.html" target="_blank">
+    <div class="nav-option">
+      <p class="bold">Orders</p>
+    </div>
+  </a>
+  
+</div>
+
+      <a href="cart.html" target="_blank">
+      <div class="nav-cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>Cart</span>
+      </div>
+      </a>
+    </div>
+  </nav>
+    </header>
+  
+  
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <ul>
+      <li class="active" ><i class="fa fa-home"></i> Dashboard</li>
+      <li><i class="fa fa-box"></i> Products</li>
+      <li><i class="fa fa-shopping-cart"></i> Orders</li>
+      <li><i class="fa fa-users"></i> Customers</li>
+      <li><i class="fa fa-chart-line"></i> Analytics</li>
+      <li><i class="fa fa-cog"></i> Settings</li>
+      <li class="logout"><i class="fa fa-sign-out-alt"></i> Logout</li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <h2 class="page-title">Dashboard Overview</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Total Sales</h3>
+        <p>$52,450</p>
+      </div>
+      <div class="card">
+        <h3>Orders</h3>
+        <p>3,240</p>
+      </div>
+      <div class="card">
+        <h3>Customers</h3>
+        <p>1,140</p>
+      </div>
+      <div class="card">
+        <h3>Products</h3>
+        <p>720</p>
+      </div>
+    </div>
+
+    <section class="recent-section">
+      <div class="recent-header">
+        <h3>Recent Orders</h3>
+        <button>View All</button>
+      </div>
+
+      <table class="recent-table">
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Customer</th>
+            <th>Status</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#1001</td>
+            <td>John Doe</td>
+            <td><span class="status delivered">Delivered</span></td>
+            <td>$120.00</td>
+          </tr>
+          <tr>
+            <td>#1002</td>
+            <td>Mary Jane</td>
+            <td><span class="status pending">Pending</span></td>
+            <td>$250.00</td>
+          </tr>
+          <tr>
+            <td>#1003</td>
+            <td>Chris Evans</td>
+            <td><span class="status shipped">Shipped</span></td>
+            <td>$340.00</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+</body>
+
+</html>

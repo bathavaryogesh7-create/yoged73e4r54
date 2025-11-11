@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Clone — Checkout</title>
+  <link rel="stylesheet" href="payment.css">
+  <link rel="stylesheet" href="navbar.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <div class="logo">
+        <img src="amazon logo.png"alt="Amazon Logo" />
+      </div>
+      
+    </div>
+
+    <div class="nav-center">
+      <select >
+        <option>All</option>
+        <option>Electronics</option>
+        <option>Books</option>
+        <option>Fashion</option>
+      </select>
+      <input type="text" placeholder="Amazon is here....by yogesh" class="search-input" />
+      <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
+<a href="signin.html" target="_self">
+    <div class="nav-right"> <!--this is for maintain our sign in right-->
+  <a href="signin.html" target="_self">
+    <p class="small">Hello, Sign in</p>
+  </a>
+  <a href="order-confirmation.html" target="_blank">
+    <div class="nav-option">
+      <p class="bold">Orders</p>
+    </div>
+  </a>
+  
+</div>
+
+      <a href="cart.html" target="_blank">
+      <div class="nav-cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>Cart</span>
+      </div>
+      </a>
+    </div>
+  </nav>
+  </header>
+
+  <!-- Checkout Section -->
+  <main class="checkout-section">
+    <h1>Checkout</h1>
+
+    <div class="checkout-container">
+      <!-- Left: Address + Payment -->
+      <div class="checkout-left">
+        <section class="address">
+          <h2>Shipping Address</h2>
+          <form>
+            <input type="text" placeholder="Full Name" >
+            <input type="text" placeholder="Address Line 1" >
+            <input type="text" placeholder="City" >
+            <div class="half">
+              <input type="text" placeholder="State" >
+              <input type="text" placeholder="Pincode">
+            </div>
+            <input type="tel" placeholder="Mobile Number">
+          </form>
+        </section>
+
+        <section class="payment">
+          <h2>Payment Method</h2>
+          <label><input type="radio" name="payment" checked> UPI / Wallet</label>
+          <label><input type="radio" name="payment"> Credit / Debit Card</label>
+          <label><input type="radio" name="payment"> Cash on Delivery</label>
+        </section>
+      </div>
+
+      <!-- Right: Order Summary -->
+       
+      <div class="checkout-right">
+        <div class="summary">
+          <h2>Order Summary</h2>
+          <div class="summary-item">
+            <span>Subtotal</span>
+            <span>₹9,497</span>
+          </div>
+          <div class="summary-item">
+            <span>Shipping</span>
+            <span>Free</span>
+          </div>
+          <div class="summary-item total">
+            <span>Total</span>
+            <span>₹9,497</span>
+          </div>
+          <a href="congress.html" target="_blank">
+          <button class="place-order">Place Order</button>
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Amazon Clone — All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>E-commerce — Sign In</title>
+  <link rel="stylesheet" href="signin.css">
+</head>
+<body>
+
+  <form id="signinForm" onsubmit="return handleSubmit(event)">
+    <h2>Sign in to your account</h2>
+
+    <div>
+      <label for="email">Email:</label>
+      <input id="email" name="email" type="email" placeholder="you@example.com" required>
+    </div>
+
+    <div>
+      <label for="password">Password:</label>
+      <input id="password" name="password" type="password" placeholder="Enter your password" required>
+      <button type="button" onclick="togglePassword()">Show</button>
+    </div>
+
+    <button type="submit">Sign In</button>
+  </form>
+
+  <script>
+    // see the Password
+    function togglePassword() {
+      const pw = document.getElementById("password");
+      pw.type = pw.type === "password" ? "text" : "password";
+    }
+
+    // Form Submit Handler
+    function handleSubmit(event) {
+      event.preventDefault(); // stop default submit refresh
+
+      let email = document.getElementById("email").value.trim();
+      let password = document.getElementById("password").value.trim();
+
+      if (email === "" || password === "") {
+        alert("Please fill in both fields.");
+        return false;
+      }
+
+      //  Redirect to clon.html after login success
+      alert("Login successful! Redirecting...");
+      window.location.href = "home.html"; // ye line redirect karegi
+      return false;
+    }
+  </script>
+
+</body>
+</html>
